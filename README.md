@@ -1,8 +1,10 @@
-- 👋 Hi, I’m @SK8Infinity
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+-  Hi, I’m @Sxam-10
+-  I’m interested in Coding
+-  I’m currently learning C & Python 
+-  I learned HTML, CSS
+-  Planning to learn JS, C++ & Linux
+-  I’m looking to collaborate on Nothing Rn just a student bruh
+-  Sooo just living the life doing nothing
 
 <!---
 SK8Infinity/SK8Infinity is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
