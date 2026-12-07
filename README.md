@@ -5,6 +5,7 @@
 -  Planning to learn JS, C++ & Linux
 -  I’m looking to collaborate on Nothing Rn just a student bruh
 -  Sooo just living the life doing nothing
+-  (Future me here well am just going wrong way)
 
 <!---
 SK8Infinity/SK8Infinity is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
